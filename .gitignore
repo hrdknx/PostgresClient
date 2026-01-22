@@ -1,0 +1,22 @@
+# Build products
+.build/
+DerivedData/
+
+# Package.resolved
+Package.resolved
+
+# Xcode
+*.xcuserstate
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Swift Package Manager
+.swiftpm/
